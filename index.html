@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Portfolio</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <h1>Media Portfolio</h1>
+    <h2>
+      This platform will be a Media Marketplace soon for Amazing Media Content
+    </h2>
+    <div class="form-container">
+      <form
+        action="https://v1.appbackend.io/v1/rows/kofAfaVE3bd8"
+        method="POST"
+        enctype="multipart/form-data"
+      >
+        <div>
+          <input id="title" type="text" placeholder="Input Title" />
+        </div>
+        <div>
+          <input id="description" type="text" placeholder="Input Description" />
+        </div>
+        <div>
+          <input id="image" type="file" name="media" accept="image/*" />
+        </div>
+        <div>
+          <input
+            id="photographer"
+            type="text"
+            name="photographer"
+            placeholder="Input Photographer Name"
+          />
+        </div>
+        <div>
+          <button id="submit">Add Media</button>
+        </div>
+      </form>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
