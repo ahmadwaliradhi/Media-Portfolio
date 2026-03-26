@@ -15,6 +15,8 @@ async function main() {
   const URL = "https://v1.appbackend.io/v1/rows/kofAfaVE3bd8";
   const portfolios = await getData(URL);
 
+  const fragment = document.createDocumentFragment();
+
   portfolios.data.forEach((portfolio) => {
     const portfolioContainer = document.createElement("div");
     portfolioContainer.classList.add("styleCard");
@@ -33,8 +35,10 @@ async function main() {
       portfolioPhotographer,
       portfolioImage
     );
-    document.body.append(portfolioContainer);
+    fragment.append(portfolioContainer);
   });
+
+  document.body.append(fragment);
 }
 
 main();
