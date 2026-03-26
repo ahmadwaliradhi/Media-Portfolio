@@ -25,7 +25,14 @@ async function main() {
     const portfolioImage = document.createElement("img");
     portfolioTitle.textContent = portfolio.title;
     portfolioDescription.textContent = portfolio.description;
-    portfolioPhotographer.innerHTML = `This Wonderful Photograph was taken by <b>${portfolio.photographer}</b>`;
+
+    const photographerName = document.createElement("b");
+    photographerName.textContent = portfolio.photographer;
+    portfolioPhotographer.append(
+      "This Wonderful Photograph was taken by ",
+      photographerName
+    );
+
     portfolioImage.src = portfolio.image;
     portfolioContainer.append(
       portfolioTitle,
